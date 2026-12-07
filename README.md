@@ -1,53 +1,28 @@
-# Hospital Management System
+# MediCare — Hospital Management System
 
-MediCare is a hospital management application being developed incrementally over a 15-day project plan.
+A responsive React + Vite frontend prototype for a hospital management system.
 
-## Day 1 – Project foundation
+## Included
+- Welcome screen with role selection (Administrator, Doctor, Receptionist)
+- Responsive dashboard layout with sidebar navigation
+- Overview cards for patients, appointments, doctors, and beds
+- Searchable recent appointments table
+- Doctor availability panel
+- Patient activity chart and department overview
+- Responsive mobile navigation
+- Placeholder screens for the next modules
 
-- React + Vite application scaffold
-- Responsive MediCare landing page
-- Admin, Doctor and Patient portal selection preview
-- Initial project documentation
-
-> This Day 1 version is a frontend preview only. It does not implement authentication, patient records, or real hospital workflows. Do not enter real patient information.
-
-## Tech stack
-
-- React
-- Vite
-- JavaScript
-- CSS
-
-## Getting started
-
+## Run locally
 ```bash
 npm install
 npm run dev
 ```
 
-## Available scripts
-
+## Production build
 ```bash
-npm run dev
 npm run build
 npm run preview
-npm run lint
 ```
 
-## Project structure
-
-```text
-src/
-  App.jsx
-  App.css
-  index.css
-  main.jsx
-```
-
-## Development roadmap
-
-The project will be expanded in daily milestones covering role-based interfaces, hospital workflows, backend APIs, database integration, testing and CI/CD.
-
-## License
-
-To be decided.
+## Current scope
+This is a frontend prototype using sample data. Authentication, Spring Boot REST APIs, PostgreSQL persistence, and role-based authorization are planned for later implementation. Do not use the sample data for real patient care.
